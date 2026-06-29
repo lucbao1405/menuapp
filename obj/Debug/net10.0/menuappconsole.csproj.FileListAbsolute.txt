@@ -1,0 +1,14 @@
+D:\IGD\menuappconsole\bin\Debug\net10.0\menuappconsole.exe
+D:\IGD\menuappconsole\bin\Debug\net10.0\menuappconsole.deps.json
+D:\IGD\menuappconsole\bin\Debug\net10.0\menuappconsole.runtimeconfig.json
+D:\IGD\menuappconsole\bin\Debug\net10.0\menuappconsole.dll
+D:\IGD\menuappconsole\bin\Debug\net10.0\menuappconsole.pdb
+D:\IGD\menuappconsole\obj\Debug\net10.0\menuappconsole.GeneratedMSBuildEditorConfig.editorconfig
+D:\IGD\menuappconsole\obj\Debug\net10.0\menuappconsole.AssemblyInfoInputs.cache
+D:\IGD\menuappconsole\obj\Debug\net10.0\menuappconsole.AssemblyInfo.cs
+D:\IGD\menuappconsole\obj\Debug\net10.0\menuappconsole.csproj.CoreCompileInputs.cache
+D:\IGD\menuappconsole\obj\Debug\net10.0\menuappconsole.dll
+D:\IGD\menuappconsole\obj\Debug\net10.0\refint\menuappconsole.dll
+D:\IGD\menuappconsole\obj\Debug\net10.0\menuappconsole.pdb
+D:\IGD\menuappconsole\obj\Debug\net10.0\menuappconsole.genruntimeconfig.cache
+D:\IGD\menuappconsole\obj\Debug\net10.0\ref\menuappconsole.dll
